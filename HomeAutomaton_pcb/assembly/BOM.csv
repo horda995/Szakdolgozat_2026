@@ -1,0 +1,7 @@
+"Designator","Comment","Footprint","LCSC Part #"
+"U1","ULN2003A","Package_SO:SOIC-16_3.9x9.9mm_P1.27mm","C7512"
+"J6","SCD41","Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical","C2718488"
+"J2","ESP32-S3_Right","Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical","C41376161"
+"J1","ESP32-S3_Left","Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical","C41376161"
+"D1","SMBJ12A","Diode_SMD:D_SMB","C19077565"
+"C1,C3,C4,C5","100n","Capacitor_SMD:C_0603_1608Metric","C14663"

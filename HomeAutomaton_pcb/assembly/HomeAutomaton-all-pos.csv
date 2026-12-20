@@ -1,0 +1,10 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+C1,100n,C_0603_1608Metric,172.525,-134.25,180,top
+C3,100n,C_0603_1608Metric,137.525,-110.75,180,top
+C4,100n,C_0603_1608Metric,102.5,-98.275,90,top
+C5,100n,C_0603_1608Metric,102.5,-109.75,90,top
+D1,SMBJ12A,D_SMB,156,-105,-90,top
+J1,ESP32-S3_Left,PinSocket_1x22_P2.54mm_Vertical,105.596,-103.23,0,top
+J2,ESP32-S3_Right,PinSocket_1x22_P2.54mm_Vertical,131,-103.23,0,top
+J6,SCD41,PinSocket_1x04_P2.54mm_Vertical,96.25,-89.5,90,top
+U1,ULN2003A,SOIC-16_3.9x9.9mm_P1.27mm,137.225,-103.365,0,top
