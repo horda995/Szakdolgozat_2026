@@ -1,2 +1,2 @@
 # Szakdolgozat_2026
-Releváns fájlok az "IoT-alapú okosablak rendszer tervezése és kivitelezése" című szakdolgozatomhoz.
+Forráskód és releváns fájlok az "IoT-alapú okosablak rendszer tervezése és kivitelezése" című szakdolgozatomhoz.
